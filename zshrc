@@ -105,11 +105,12 @@ source $ZSH/oh-my-zsh.sh
 
 alias v='nvim'
 alias lg='lazygit'
+alias nconf='cd ~/.config/nvim'
 alias search='yay --noconfirm --needed'
 alias get='yay -S --noconfirm --needed'
 
-unsetopt PROMPT_SP
-
+# unsetopt PROMPT_SP
+PROMPT_EOL_MARK=''
 
 #
 # Example aliases
