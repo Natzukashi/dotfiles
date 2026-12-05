@@ -32,7 +32,7 @@ hl.config({
 	},
 
 	decoration = {
-		rounding = 5,
+		rounding = 0,
 		blur = {
 			enabled = false,
 		},
@@ -53,6 +53,9 @@ hl.config({
 	},
 
 	cursor = { no_hardware_cursors = true },
+	xwayland = {
+		force_zero_scaling = true,
+	},
 
 	misc = {
 		disable_hyprland_logo = true,
@@ -80,7 +83,7 @@ hl.animation({ leaf = "border", enabled = true, speed = 2, bezier = "fast" })
 hl.monitor({
 	output = "eDP-1",
 	mode = "1920x1080@165",
-	scale = 1,
+	scale = 1.33,
 })
 
 -- ============================================================
@@ -113,7 +116,7 @@ hl.window_rule({
 
 local mod = "SUPER"
 local terminal = "kitty"
-local fileManager = "dolphin"
+local fileManager = "luciole"
 local ipc = "noctalia msg "
 
 -- Terminal
