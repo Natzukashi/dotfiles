@@ -14,9 +14,7 @@ PS1='[\u@\h \W]\$ '
 
 eval "$(starship init bash)"
 
-alias v='nvim'
-alias lg='lazygit'
-alias nconf='cd ~/.config/nvim'
+alias v='vim'
 alias search='yay --noconfirm --needed'
 alias get='yay -S --noconfirm --needed'
 
