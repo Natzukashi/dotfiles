@@ -20,49 +20,51 @@ hl.env("AQ_FORCE_LINEAR_BLIT", "0")
 -- ============================================================
 
 hl.config({
-	general = {
-		gaps_in = 3,
-		gaps_out = 7,
-		border_size = 2,
-		["col.active_border"] = "rgba(D282AFff)",
-		["col.inactive_border"] = "rgba(2d478cff)",
-		layout = "dwindle",
-		allow_tearing = false,
-		resize_on_border = true,
-	},
+    general = {
+        gaps_in = 3,
+        gaps_out = 7,
+        border_size = 2,
+        ["col.active_border"] = "rgba(D282AFff)",
+        ["col.inactive_border"] = "rgba(2d478cff)",
+        layout = "dwindle",
+        allow_tearing = false,
+        resize_on_border = true,
+    },
 
-	decoration = {
-		rounding = 0,
-		blur = {
-			enabled = false,
-		},
-	},
+    decoration = {
+        rounding = 0,
+        blur = {
+            enabled = false,
+        },
+    },
 
-	animations = { enabled = true },
+    animations = {
+        enabled = true,
+    },
 
-	input = {
-		kb_layout = "us",
-		repeat_delay = 200,
-		repeat_rate = 35,
-		numlock_by_default = true,
-		follow_mouse = 1,
-		sensitivity = 0.4,
-		touchpad = {
-			natural_scroll = true,
-		},
-	},
+    input = {
+        kb_layout = "us",
+        repeat_delay = 200,
+        repeat_rate = 35,
+        numlock_by_default = true,
+        follow_mouse = 1,
+        sensitivity = 0.4,
+        touchpad = {
+            natural_scroll = true,
+        },
+    },
 
-	cursor = { no_hardware_cursors = true },
-	xwayland = {
-		force_zero_scaling = true,
-	},
+    cursor = { no_hardware_cursors = true },
+    xwayland = {
+        force_zero_scaling = true,
+    },
 
-	misc = {
-		disable_hyprland_logo = true,
-		force_default_wallpaper = 0,
-	},
+    misc = {
+        disable_hyprland_logo = true,
+        force_default_wallpaper = 0,
+    },
 
-	dwindle = { preserve_split = true },
+    dwindle = { preserve_split = true },
 })
 
 -- ============================================================
@@ -81,9 +83,9 @@ hl.animation({ leaf = "border", enabled = true, speed = 2, bezier = "fast" })
 -- ============================================================
 
 hl.monitor({
-	output = "eDP-1",
-	mode = "1920x1080@165",
-	scale = 1.33,
+    output = "eDP-1",
+    mode = "1920x1080@165",
+    scale = 1.33,
 })
 
 -- ============================================================
@@ -91,14 +93,14 @@ hl.monitor({
 -- ============================================================
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("kbuildsycoca6")
-	hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
-	hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
-	-- hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
-	hl.exec_cmd("noctalia")
-	hl.exec_cmd("nwg-look -a")
-	hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme prefer-dark")
-	hl.exec_cmd("gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3")
+    hl.exec_cmd("kbuildsycoca6")
+    hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+    hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+    -- hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
+    hl.exec_cmd("noctalia")
+    hl.exec_cmd("nwg-look -a")
+    hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme prefer-dark")
+    hl.exec_cmd("gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3")
 end)
 
 -- ============================================================
@@ -106,8 +108,13 @@ end)
 -- ============================================================
 
 hl.window_rule({
-	match = { class = "firefox", title = "^Picture-in-Picture$" },
-	float = true,
+    match = { class = "firefox", title = "^Picture-in-Picture$" },
+    float = true,
+})
+
+hl.window_rule({
+    match = { class = "dev.zed.Zed" },
+    opacity = "0.75 override 0.75 override 0.75 override",
 })
 
 -- ============================================================
@@ -167,9 +174,9 @@ hl.bind(mod .. " + CTRL + Down", hl.dsp.window.move({ direction = "down" }))
 
 -- Workspaces (focus = switch, window.move = send window)
 for i = 1, 9 do
-	local key = i % 10
-	hl.bind(mod .. " + " .. key, hl.dsp.focus({ workspace = i }))
-	hl.bind(mod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+    local key = i % 10
+    hl.bind(mod .. " + " .. key, hl.dsp.focus({ workspace = i }))
+    hl.bind(mod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 hl.bind(mod .. " + 0", hl.dsp.focus({ workspace = 10 }))
 hl.bind(mod .. " + SHIFT + 0", hl.dsp.window.move({ workspace = 10 }))

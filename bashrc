@@ -14,7 +14,6 @@ PS1='[\u@\h \W]\$ '
 
 eval "$(starship init bash)"
 
-alias v='vim'
+alias zed='zeditor'
 alias search='yay --noconfirm --needed'
 alias get='yay -S --noconfirm --needed'
-
