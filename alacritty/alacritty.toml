@@ -1,0 +1,16 @@
+[general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
+
+[window]
+opacity = 0.9
+padding = {x = 18, y = 18}
+decorations = 'None'
+
+[font]
+normal = { family = "IosevkaTerm Nerd Font Propo", style = "Regular" }
+size = 14
+
+[cursor]
+blink_interval = 500
+style = {blinking = "always"}
+
