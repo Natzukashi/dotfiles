@@ -8,6 +8,7 @@ declare -A links=(
     ["hypr"]="$CONFIG/hypr"
     ["alacritty"]="$CONFIG/alacritty"
     ["bashrc"]="$HOME/.bashrc"
+    ["vimrc"]="$HOME/.vimrc"
     ["clang-format"]="$HOME/.clang-format"
 )
 
