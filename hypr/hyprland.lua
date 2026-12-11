@@ -112,17 +112,17 @@ hl.window_rule({
     float = true,
 })
 
-hl.window_rule({
-    match = { class = "dev.zed.Zed" },
-    opacity = "0.75 override 0.75 override 0.75 override",
-})
+--hl.window_rule({
+--    match = { class = "dev.zed.Zed" },
+--    opacity = "0.87 override 0.87 override 0.87 override",
+--})
 
 -- ============================================================
 -- BINDS
 -- ============================================================
 
 local mod = "SUPER"
-local terminal = "alacritty"
+local terminal = "kitty"
 local fileManager = "luciole"
 local ipc = "noctalia msg "
 

@@ -1,0 +1,48 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "diff_view_style": "split",
+  "git_panel": {
+    "tree_view": false
+  },
+  "buffer_font_family": "IosevkaTerm Nerd Font",
+  "terminal": {
+    "font_features": {
+      "calt": true,
+      "liga": true,
+    }
+  },
+  "ui_font_family": "Atkinson Hyperlegible",
+  "markdown_preview": {},
+  "accessible_mode": false,
+  "disable_ai": true,
+  "vim_mode": true,
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Datapack Icons"
+  },
+  "ui_font_size": 18.0,
+  "buffer_font_size": 18.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Kanagawa Wave"
+  },
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "path": "/usr/bin/clangd"
+      }
+    }
+  }
+}

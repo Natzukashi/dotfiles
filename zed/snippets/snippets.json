@@ -1,0 +1,10 @@
+{
+  "languages": {
+    "C": {
+      "lsp_insert_mode": "insert"
+    },
+    "C++": {
+      "lsp_insert_mode": "insert"
+    }
+  }
+}
