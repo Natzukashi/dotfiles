@@ -7,9 +7,8 @@ padding = { x = 18, y = 18 }
 decorations = 'None'
 
 [font]
-normal = { family = "IosevkaTerm Nerd Font", style = "Regular" }
-size = 14
+normal = { family = "Fira Code", style = "Regular" }
+size = 13
 
 [cursor]
 unfocused_hollow = true
-

@@ -7,6 +7,7 @@ CONFIG="$HOME/.config"
 declare -A links=(
     ["hypr"]="$CONFIG/hypr"
     ["alacritty"]="$CONFIG/alacritty"
+    ["zed"]="$CONFIG/zed"
     ["bashrc"]="$HOME/.bashrc"
     ["clang-format"]="$HOME/.clang-format"
 )
