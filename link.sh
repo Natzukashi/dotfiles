@@ -6,8 +6,8 @@ CONFIG="$HOME/.config"
 # map: source (relative to ~/dotfiles) -> target
 declare -A links=(
     ["hypr"]="$CONFIG/hypr"
-    ["alacritty"]="$CONFIG/alacritty"
-    ["zed"]="$CONFIG/zed"
+    ["kitty"]="$CONFIG/kitty"
+    ["noctalia"]="$CONFIG/noctalia"
     ["bashrc"]="$HOME/.bashrc"
     ["clang-format"]="$HOME/.clang-format"
 )

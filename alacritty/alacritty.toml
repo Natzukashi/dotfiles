@@ -2,14 +2,13 @@
 import = ["~/.config/alacritty/themes/noctalia.toml"]
 
 [window]
-opacity = 0.9
-padding = { x = 18, y = 18 }
-dimensions = { columns = 120, lines = 36 }
+opacity = 0.8
+padding = { x = 10, y = 10 }
 # decorations = 'None'
 
 
 [font]
-normal = { family = "Iosevka Term Nerd Font", style = "Regular" }
+normal = { family = "Ubuntu Mono Nerd Font", style = "Regular" }
 size = 15
 
 [cursor]

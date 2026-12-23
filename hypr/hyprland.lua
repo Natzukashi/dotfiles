@@ -122,7 +122,7 @@ hl.window_rule({
 -- ============================================================
 
 local mod = "SUPER"
-local terminal = "alacritty"
+local terminal = "kitty"
 local fileManager = "luciole"
 local ipc = "noctalia msg "
 
