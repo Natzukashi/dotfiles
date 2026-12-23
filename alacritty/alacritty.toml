@@ -2,13 +2,15 @@
 import = ["~/.config/alacritty/themes/noctalia.toml"]
 
 [window]
-opacity = 0.8
+opacity = 0.9
 padding = { x = 18, y = 18 }
-decorations = 'None'
+dimensions = { columns = 120, lines = 36 }
+# decorations = 'None'
+
 
 [font]
-normal = { family = "Fira Code", style = "Regular" }
-size = 13
+normal = { family = "Iosevka Term Nerd Font", style = "Regular" }
+size = 15
 
 [cursor]
 unfocused_hollow = true
