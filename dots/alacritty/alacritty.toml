@@ -1,0 +1,15 @@
+[general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
+
+[window]
+opacity = 0.8
+padding = { x = 10, y = 10 }
+# decorations = 'None'
+
+
+[font]
+normal = { family = "Ubuntu Mono Nerd Font", style = "Regular" }
+size = 15
+
+[cursor]
+unfocused_hollow = true
