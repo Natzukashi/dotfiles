@@ -112,10 +112,10 @@ hl.window_rule({
 	float = true,
 })
 
---hl.window_rule({
---    match = { class = "dev.zed.Zed" },
---    opacity = "0.87 override 0.87 override 0.87 override",
---})
+hl.window_rule({
+   match = { class = "codium" },
+   opacity = "0.80 override 0.80 override 0.80 override",
+})
 
 -- ============================================================
 -- BINDS

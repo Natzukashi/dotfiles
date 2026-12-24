@@ -16,6 +16,6 @@ eval "$(starship init bash)"
 
 alias zed='zeditor'
 alias v='nvim'
-alias nconf='cd ~/.config/nvim/'
+alias nconf='cd ~/.config/nvim/ && nvim .'
 alias search='yay --noconfirm --needed'
 alias get='yay -S --noconfirm --needed'
