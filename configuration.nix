@@ -62,6 +62,25 @@
     neovim
   ];
 
+  hardware.graphics.enable = true;
+  hardware.graphics.enable32Bit = true;
+  services.xserver.videoDrivers = [ "amdgpu" "nvidia"];
+
+  hardware.nvidia = {
+    open = true;
+    modesetting.enable = true;
+    powerManagement.enable = true;
+    powerManagement.finegrained = true;
+
+    prime = {
+        offload.enable = true;
+        offload.enableOffloadCmd = true;
+        offload.offloadCmdMainProgram = "prime-run";
+        amdgpuBusId = "PCI:5:0:0";
+        nvidiaBusId = "PCI:1:0:0";
+    };
+  };
+
   system.stateVersion = "26.11"; 
 }
 
